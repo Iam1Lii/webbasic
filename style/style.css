@@ -1,0 +1,792 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-control{
+  width: 100%;
+  height: 96px;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 50px;
+}
+.logo1 a img{
+  width: 200px;
+  
+}
+.text{
+  display: flex;
+  gap: 30px;
+}
+.navbar{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 50px;
+}
+.navbar a{
+  color: rgb(99, 145, 231);
+  text-decoration: none;
+  font-size: 10px;
+  font-family: "Khmer", sans-serif;
+}
+.navbar a:hover{
+  color: red;
+  transition: 0.5s;
+}
+.flag img{
+  width: 50px;
+}
+.menu{
+  display: none;
+}
+.main-control div p span{
+ font-size: 50px;
+}
+@media( width < 1024px){
+ .navbar a{
+    display: none;
+  }
+  .menu {
+    display: block;
+  }
+  .logo1 a img{
+    width: 150px;
+  }
+  .flag img{
+    width: 80px;
+  }
+  .main-control{
+    padding: 0 10px;
+
+  }
+}
+.hero-section{
+  width: 100%;
+  height: 65vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0px 30px;
+}
+.hero-section::before{
+  content: "";
+  width: 100%;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  background-image: url(../Album/sunset.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  opacity: 0.5;
+}
+.hero-content{
+  width: 800px;
+  height: auto;
+  margin-left: 5%;
+  position: relative;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+}
+@media (width < 1024px) {
+  .hero-content{
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+    position: relative;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    overflow: hidden;
+  }
+  .hero-content h1{
+    font-size: 30px;
+  }
+  .hero-content p{
+    font-size: 16px;
+  }
+}
+.hero-content ::before{
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: gray;
+  position: absolute;
+  z-index: -1;
+  opacity: 0.5;
+  border-radius: 10px;
+}
+.hero-content h1{
+  font-family:"Khmer", sans-serif;
+}
+.hero-content  .button{
+  width: 150px;
+  padding: 10px 20px;
+  background-color: brown;
+  border-radius: 50px;
+  text-decoration: none;
+  color: aliceblue;
+  font-family: "Khmer", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.button i{
+  position: relative;
+  top: 5px;
+  z-index: 2;
+  
+}
+
+.hero-content .button:hover {
+background-color: blue;
+transition: 0.5s;
+}
+@media (width < 500px) {
+  .hero-section{
+    height: auto;
+  }
+}
+.search-container{
+  width: 100%;
+  height: 40vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media (width < 768px){
+  .search-container{
+    height: 400px;
+  }
+}
+
+@media (width < 1024px) {
+  .search-container{
+  width: 100%;
+  height: 50vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+}
+
+.search-container::before{
+     content: "";
+     width: 100%;
+     height: 100%;
+     top: 0px;
+     left: 0px;
+     position: absolute;
+     background-image: url("/Album/background.png");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     z-index: -1 ;
+     /* opacity: 0.7; */
+  } 
+  .search-content{
+    width: 500px;
+    height: auto;
+    display: flex;
+    background-color: aliceblue;
+    border-radius: 30px;
+    position: absolute;
+    z-index: 2;
+    top: 50px;
+  }
+  .search-content button{
+    width:20% ;
+    height: 60px;
+    border-radius: 30px;
+    background-color: brown;
+    border: none;
+    color: aliceblue;
+    font-size: 18px;
+    font-family: "Khmer", sans-serif; 
+  }
+  .search-content .search-bar{
+    width: 80%;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    padding: 20px;
+    
+  }
+@media (max-width:768px){
+  .search-content{
+    width:96%;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    border-radius:30px;
+    position: absolute ;
+    z-index: 2;
+    gap: 20px;
+  }
+
+  .search-content .search-bar{
+    width: 100%;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    
+  }
+
+  .search-content button{
+    width: 100%;
+    height: 60px;
+    border-radius: 30px;
+    background-color: brown;
+    border: none;
+    font-size: 20px;
+    color: aliceblue;
+    font-family: "Khmer", sans-serif;;
+  }
+
+}
+@media (width < 500px) {
+  .search-container{
+    width: 99vw;
+    height: 60vh;
+  }
+}
+.discription{
+  position: absolute;
+  z-index: 2;
+  bottom: 70px;
+  padding:20px;
+}
+.discription p{
+  font-size: 16px;
+  font-family: "Khmer", sans-serif;
+  color: aliceblue;
+}
+@media (width < 760px){
+  .discription{
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+  }
+}
+.start-search{
+   width: 100%;
+   height: auto;
+   padding: 50px;
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+   justify-content: center;
+   /* background-color: aqua; */
+}
+.start-search h2{
+  font-size: 20px;
+  font-family:"Khmer", sans-serif; 
+  color: navy;
+  text-align: center;
+  /* padding: 30px; */
+}
+
+
+.start-search .card-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 250px ;
+  gap: 20px;
+  /* border: 2px solid gray; */
+}
+.card-container .card{
+  box-shadow: 0px 0px 10px gray;
+  border-radius: 10px;
+}
+@media (width < 1024px) {
+  .start-search .card-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 15px;
+  }
+  .start-search{
+    padding: 20px;
+  }
+}
+@media (width < 576px) {
+  .start-search .card-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 200px 200px 200px 200px ;
+    gap: 15px;
+  }
+  .start-search{
+    padding: 15px;
+  }
+}
+.card img{
+  padding: 20px 100px;
+}
+.card a{
+  font-size: 15px;
+  font-family:"Khmer", sans-serif; 
+  color: navy;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+}
+.card a:hover{
+  color: red;
+  transition: 0.5s;
+}
+.second-control{
+  width: 100%;
+  height: auto;
+  /* padding: 50px; */
+  display: flex;
+  /* flex-direction: column; */
+  gap: 30px;
+  justify-content: space-between;
+}
+.banner1{
+  width: 100%;
+  height: 150px;
+  background-color: navy;
+  /* background-image: url("../Album/background.png"); */
+  position: center;
+  /* background-repeat: no-repeat;    */
+  background-size: cover;
+  top: 0;
+  left:0;
+}
+.banner1 p{
+  font-size: 30px;
+  font-family:"Khmer", sans-serif; 
+  color: aliceblue;
+  text-align: center;
+  padding: 50px;
+}
+@media (width<576px){
+  .banner1{
+  width: 100%;
+  height: 150px;
+  position: center;
+  background-repeat: no-repeat;   
+  background-size: cover;
+  top: 0;
+  left:0;
+  }
+}
+.new-card{
+  width: 60%;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 200px 200px 200px;
+  gap: 20px;
+  padding: 30px 50px;
+}
+.white-card{
+  box-shadow: 0px 0px 10px gray;
+  border-radius: 10px;
+}
+.map img{
+  width: 100%;
+  /* padding: 30px 50px ; */
+  /* flex-direction: column; */
+}
+@media (width < 1024px) {
+  .new-card{
+  width: 90%;
+  }
+}
+@media (width < 768px) {
+  .second-control{
+    display: block;
+  }
+  .new-card{
+  width: 100%;
+  height: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 250px 250px 250px;
+  gap: 20px;
+  padding: 30px 50px;
+  }
+  .map img{
+    display: block;
+  }
+  .white-card{
+    /* height: auto; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+  }
+  .white-card img{
+    width: 135px;
+    padding: 20px ;
+  }
+  .white-card a{
+    font-size: 10px;
+    text-align: center;
+    /* padding: 0px 0px; */
+  }
+  .white-card h1{
+    font-size: 15px;
+    /* display: flex;
+    align-items: center; */
+    text-align: center;
+    /* padding: 30px; */
+  }
+}
+@media (width < 300px){
+  .new-card{
+    height: auto;
+  }
+  .white-card{
+    height: auto;
+  }
+  
+}
+.white-card{
+  display: flex;
+  justify-content: space-between;
+}
+.white-card img{
+  /* width: 30%; */
+  height: 150px;
+  padding: 20px 30px;
+  /* display: flex;
+  justify-content:space-between ; */
+
+}
+.white-card a{
+  font-size: 12px;
+   font-family: "Khmer", sans-serif; 
+   color: black;
+   text-decoration: none;
+   padding: 20px;
+   /* padding:20px 30px ; */
+}
+h1{
+  color: navy;
+}
+.third-control{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  /* background-color: aqua; */
+}
+.banner2{
+   width: 100%;
+   height: 150px;
+   background-color: navy;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   top: 0;
+   left: 0;
+}
+.banner2 p{
+  font-size: 25px;
+  color: aliceblue;
+  font-family: "Khmer", sans-serif;  
+  text-align: center;
+  padding: 60px ;
+}
+@media (width<766px) {
+  .banner2{
+    width: 100%;
+    height: auto;
+  }
+}
+.photo img{
+  width: 100%;
+  height: auto;
+  padding: 50px;
+}
+.login button{
+  width: 350px;
+  height: 40px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-family:"Khmer", sans-serif;
+  color: aliceblue;
+  background-color: #db2441;
+  border-color: #db2441;
+  /* margin: 250px 400px; */
+}
+@media (width < 1024px) {
+  .third-control{
+    display: flex;
+    flex-direction: column;
+  }
+  
+}
+.forth-control{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.small-box{
+  width: 150px;
+  height: 40px;
+  background-color: navy;
+  border-radius: 5px;
+  /* padding: 100px; */
+}
+.small-box p{
+  font-size: 15px;
+  color: aliceblue;
+  font-family:"Khmer", sans-serif ;
+  text-align: center;
+  padding: 10px;
+}
+.max-logo{
+  width: 90%;
+  background-size: cover;
+  background-position: center;
+  top: 0;
+  left: 0;
+  /* display: flex;
+  align-items: center; */
+  /* padding: 10px; */
+}
+@media (width<1024px) {
+  .small-box{
+    margin: 10px;
+  }
+  .max-logo img{
+    width: 100%;
+  }
+}
+.banner3{
+   width: 100%;
+   height: 150px;
+   background-color: navy;
+   font-size: 30px;
+   font-family:"Khmer", sans-serif  ;
+   color: aliceblue;
+   text-align: center;
+   padding: 50px;
+   background-position: center;
+   background-size: cover;
+   top: 0;
+   left: 0;
+}
+.fifth-control{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+}
+.fifth-control .long-card{
+  /* height: auto; */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 500px ;
+  gap: 30px;
+}
+.pic-card{
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px gray;
+}
+@media (width < 1024px) {
+  .fifth-control .long-card{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 600px 600px ;
+  gap: 30px;
+  }
+  
+}
+
+@media (width < 768px) {
+   .fifth-control .long-card{
+  display: grid;
+  grid-template-columns: 1fr ;
+  grid-template-rows: 600px 600px  600px 600px;
+  gap: 30px;
+  }
+  
+}
+.pic-card{
+  /* width: 10%;
+  height: auto; */
+  display: flex;
+  flex-direction: column;
+}
+.pic-card img{
+  width: 100%;
+  height: 500px;
+  height: auto;
+  border-radius: 10px 10px 0px 0px;
+}
+.pic-card a{
+  font-size: 15px;
+  color: gray;
+  font-family:"Khmer", sans-serif ;
+  /* text-align: center; */
+  padding: 10px;
+  text-decoration: none;
+}
+h1{
+  font-size: 15px;
+  color:navy;
+  font-family:"Khmer", sans-serif ;
+  /* text-align: center; */
+  padding: 10px;
+  text-decoration: none;
+}
+.pic-card button{
+  width: 130px;
+  height: 40px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-family:"Khmer", sans-serif;
+  color: aliceblue;
+  background-color: #db2441;
+  border-color: #db2441;
+  /* margin: 50px 80px; */
+}
+  .btn{
+  width: 130px;
+  height: 50px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-family:"Khmer", sans-serif;
+  color: aliceblue;
+  background-color: #db2441;
+  border-color: #db2441;
+  align-items: center;
+  margin: 0 auto;
+}
+.pic-card .eternal{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  /* margin: 17px; */
+}
+.last-page{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: navy;
+  background-position: center;
+  background-size: cover;
+  gap: 10px;
+  padding: 10px;
+  top: 0;
+  left: 0;
+  opacity: 0.8;
+}
+.last-page .grab-page{
+  /* display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 300px; */
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 50px;
+  /* flex-direction: column; */
+}
+.all-page p{
+  font-size: 20px;
+  color: aliceblue;
+  padding: 10px 0px;
+  font-family:"Khmer", sans-serif;
+  /* text-align: center; */
+} 
+.all-page a{
+  font-size: 30px;
+  color: aliceblue;
+  font-family:"Khmer", sans-serif ;
+  text-decoration: none;
+  text-align: center;
+  padding-top: 100px;
+  padding: 200px 0px;
+}
+.all-page img{
+ padding: 30px 0px;
+ width: 120px;
+ background-image: navy;
+}
+.call a{
+  font-size: 20px;
+  color: aliceblue;
+  font-family:"Khmer", sans-serif ;
+  text-align: center;
+}
+.command{
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  
+}
+.commander{
+  display: flex;
+  justify-content: start;
+  gap: 50px;
+}
+
+
+@media ( width <1200px) {
+  .last-page{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .last-page .grab-page{
+     display: block;
+  }
+ 
+}
+@media (width< 800px) {
+  .last-page{
+    width: 100%;
+    display: block;
+
+  }
+  .command{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+
+
+
+
+
+
+
+
